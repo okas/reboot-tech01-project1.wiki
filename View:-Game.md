@@ -1,0 +1,1 @@
+Game view's description and behavior.
