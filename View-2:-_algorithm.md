@@ -6,6 +6,7 @@
    1. Every other additional tile will have some leveraging effect of final points for eliminated cluster.
 1. There will be levels.
 1. There can be super helpers. These are considered as optional features to be implemented later, if time allows.
+1. There will be fixed amount of levels, 5?
 
 ## ToDo:
 
