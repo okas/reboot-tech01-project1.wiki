@@ -2,7 +2,7 @@
 
 # About...
 
-This project will be type of game called [tile-matching game](https://en.wikipedia.org/wiki/Tile-matching_video_game), in recient years most popular version of it would probably be [Candy Crush Saga](https://en.wikipedia.org/wiki/Candy_Crush_Saga#:~:text=Candy%20Crush%20Saga%20is%20a,their%20browser%20game%20Candy%20Crush.).
+This project will be type of game called [tile-matching game](https://en.wikipedia.org/wiki/Tile-matching_video_game), in recent years most popular version of it would probably be [Candy Crush Saga](https://en.wikipedia.org/wiki/Candy_Crush_Saga#:~:text=Candy%20Crush%20Saga%20is%20a,their%20browser%20game%20Candy%20Crush.).
 
 ## Some versions of sketches of the project's UI (slides):
 
