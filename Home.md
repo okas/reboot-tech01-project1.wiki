@@ -12,4 +12,4 @@
     </embed>
 </object>
 
-<object width="400" height="400" data="../files/8651073/Crush_2.pdf"></object>
+<object width="400" height="400" data="../files/8651073/Crush_2.pdf"  type="application/pdf"></object>
