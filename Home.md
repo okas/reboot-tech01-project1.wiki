@@ -12,6 +12,6 @@ This project will be type of game called [tile-matching game](https://en.wikiped
 
 ## Take a look at the project in details:
 
-- [View 1: Start](View%201%3A%20Start.md)
+- [View 1: Start](View%201%3A%20Start)
 - [View 2: Game arena](View%202%3A%20Game%20arena.md)
 - [View 3: Game over](View%203%3A%20Game%20over.md)
