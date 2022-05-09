@@ -15,3 +15,4 @@
 ## Extras:
 - [ ] Game type with obstacle tiles.
 - [ ] Special effects: explosions, sounds, effective tile appear/disappear. In short more visual eye candy stuff.
+- [ ] Two versus players, beating game goals.
