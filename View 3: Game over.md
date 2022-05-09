@@ -15,5 +15,5 @@ This is the page, where user will ge sent in case on loosing the game. One must 
 ## User can do
 
 - Respond to question **Play again?**:
-  - _Yes_: => will be forwarded to [View 1: Start](View%201%3A%20Start.md)
+  - _Yes_: => will be forwarded to [View 1: Start](View%201%3A%20Start)
   - _No_: => ?? _close browser/tab_ | _forward to index page to play games of other teams_ ??

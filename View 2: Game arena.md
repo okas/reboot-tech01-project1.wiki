@@ -30,4 +30,4 @@ This is the main page, where the game happens.
 ### Loosing the game
 
 In case user has failed to accomplish ?? _targets_ | _conditions_ the game is lost.
-User will be forwarded to [View 3: Game over](View%203%3A%20Game%20over.md)
+User will be forwarded to [View 3: Game over](View%203%3A%20Game%20over)
